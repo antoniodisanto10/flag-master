@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLAG MASTER - World Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <!-- SCHERMATA INIZIALE -->
+        <section id="home-screen" class="screen active">
+            <div class="logo">🌍 FLAG MASTER</div>
+
+            <div class="home-content">
+                <div class="earth">🌎</div>
+                <span class="subtitle">THE WORLD FLAG CHALLENGE</span>
+
+                <h1>Quanto conosci<br><span>il mondo?</span></h1>
+
+                <p>
+                    Riconosci le bandiere di tutti i Paesi
+                    e dimostra di essere un vero esperto!
+                </p>
+
+                <div class="features">
+                    <div>🚩 195 Paesi</div>
+                    <div>⚡ Quiz casuale</div>
+                    <div>🏆 Classifica punti</div>
+                </div>
+
+                <button id="start-btn" class="main-btn">
+                    INIZIA A GIOCARE →
+                </button>
+
+                <p class="small-text">ARE YOU READY?</p>
+            </div>
+        </section>
+
+        <!-- SCHERMATA GIOCO -->
+        <section id="game-screen" class="screen">
+
+            <header class="game-header">
+                <div class="logo small">🌍 FLAG MASTER</div>
+                <div class="score">🏆 <span id="score">0</span> punti</div>
+            </header>
+
+            <div class="progress-info">
+                <span id="question-number">DOMANDA 1 / 195</span>
+                <span id="percentage">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+
+            <div class="quiz-card">
+
+                <span class="subtitle">INDOVINA LA BANDIERA</span>
+
+                <h2>Di quale Paese è questa bandiera?</h2>
+
+                <div class="flag-container">
+                    <img id="flag-image" src="" alt="Bandiera">
+                </div>
+
+                <div id="answers" class="answers-grid"></div>
+
+                <div id="feedback" class="feedback"></div>
+
+                <button id="next-btn" class="main-btn hidden">
+                    PROSSIMA DOMANDA →
+                </button>
+
+            </div>
+
+            <footer>
+                FLAG MASTER © 2026
+            </footer>
+
+        </section>
+
+        <!-- SCHERMATA FINALE -->
+        <section id="end-screen" class="screen">
+
+            <div class="logo">🌍 FLAG MASTER</div>
+
+            <div class="end-content">
+                <div class="trophy">🏆</div>
+
+                <span class="subtitle">QUIZ COMPLETATO!</span>
+
+                <h1>Grande<br><span>esploratore!</span></h1>
+
+                <p>Hai completato il viaggio tra le bandiere del mondo!</p>
+
+                <div class="final-score">
+                    <span>IL TUO RISULTATO</span>
+                    <strong id="final-score">0/195</strong>
+                    <small id="final-percentage">0% di risposte corrette</small>
+                </div>
+
+                <button id="restart-btn" class="main-btn">
+                    GIOCA DI NUOVO ↻
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
